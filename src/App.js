@@ -59,7 +59,7 @@ function App() {
 
       const res = await axios.post(
 
-        "http://127.0.0.1:5000/chat",
+        "http://13.60.44.186:5000/chat",
 
         {
 
