@@ -1,0 +1,12 @@
+Creating an optimized production build...
+Failed to compile.
+
+Syntax error: C:\Users\ganesh\Desktop\mlops\chatbot-frontend\src\App.css Unknown word src= (42:3)
+ [90m 40 | [39m[33m.header[39m [33m{[39m
+ [90m 41 | [39m  background[33m:[39m white[33m;[39m
+[1m[31m>[39m[22m[90m 42 | [39m  src=[32m"reva block.png"[39m[33m;[39m
+ [90m    | [39m  [1m[31m^[39m[22m
+ [90m 43 | [39m  padding[33m:[39m 10px 20px[33m;[39m
+ [90m 44 | [39m  box-shadow[33m:[39m 0 2px 8px [36mrgba[39m[36m(0,0,0,0.1)[39m[33m;[39m
+
+
